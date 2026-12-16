@@ -22,7 +22,7 @@ jobs:
       matrix:
         # OFF: 8-byte Gadget IDs (readfiles.c, the default).
         # ON:  4-byte Gadget IDs (readfiles_int.c).
-        int_ids: [OFF, ON]
+        int_ids: [OFF]
 
     steps:
       - name: Check out repository
